@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Petal & Pine - fresh flowers, thoughtfully arranged and delivered.">
+  <title>Petal & Pine | Fresh flowers, beautifully sent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Same-day delivery across Bengaluru <span>•</span> Free delivery above ₹1,499</div>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Petal and Pine home"><span class="logo-mark">✳</span> petal<span>&</span>pine</a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#shop">Shop flowers</a>
+      <a href="#collections">Collections</a>
+      <a href="#story">Our story</a>
+    </nav>
+    <button class="cart-button" id="cartButton" type="button" aria-label="Open shopping bag">
+      Bag <span id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Flowers for the feeling</p>
+        <h1>Little moments,<br><em>made memorable.</em></h1>
+        <p class="hero-description">Seasonal blooms arranged by hand, wrapped with care, and sent to make someone's day a little brighter.</p>
+        <a class="button button-dark" href="#shop">Explore the blooms <span>↗</span></a>
+        <div class="hero-note"><span class="line"></span> Handpicked daily · Delivered with love</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?auto=format&fit=crop&w=1200&q=90" alt="A colorful hand-tied flower bouquet">
+        <div class="hero-sticker">fresh<br><strong>today</strong></div>
+        <p class="hero-caption">The Sunday<br>Market bouquet</p>
+      </div>
+    </section>
+
+    <section class="promise-strip" id="collections">
+      <div><span class="promise-icon">✿</span><strong>Always in season</strong><small>Thoughtful stems, never ordinary</small></div>
+      <div><span class="promise-icon">⌁</span><strong>Delivered today</strong><small>Order before 2pm for same-day</small></div>
+      <div><span class="promise-icon">♡</span><strong>Made to matter</strong><small>Every bouquet tells a story</small></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">The flower counter</p><h2>Pick your pretty.</h2></div><p class="section-intro">For birthdays, beginnings, thank-yous, and just because.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter flowers">
+        <button class="filter active" data-filter="all">All blooms</button><button class="filter" data-filter="bouquet">Bouquets</button><button class="filter" data-filter="roses">Roses</button><button class="filter" data-filter="seasonal">Seasonal</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=90" alt="Fresh colorful flowers in a garden"></div>
+      <div class="story-copy"><p class="eyebrow">A little about us</p><h2>Flowers should feel like a handwritten note.</h2><p>We source from local growers, follow the seasons, and make each arrangement in our Bengaluru studio. No two bunches are quite alike. That’s the lovely bit.</p><a class="text-link" href="#shop">Find your flowers <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#top"><span class="logo-mark">✳</span> petal<span>&</span>pine</a><p>Fresh flowers for everyday magic.</p><small>© 2024 Petal & Pine · Bengaluru, India</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">Your order</p><h2>Your flower bag</h2></div><button class="close-button" id="closeCart" type="button" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart"><span>✿</span><p>Your bag is waiting<br>for something lovely.</p></div></div>
+    <div class="cart-footer"><div class="total-row"><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><small>Delivery calculated at checkout</small><button class="button button-dark checkout-button" id="checkoutButton" type="button" disabled>Continue to payment <span>→</span></button></div>
+  </aside>
+
+  <div class="payment-modal" id="paymentModal" aria-hidden="true">
+    <div class="payment-card"><button class="close-button" id="closePayment" type="button" aria-label="Close payment">×</button><p class="eyebrow">Almost there</p><h2>Make it a lovely surprise.</h2><p class="modal-total">Order total <strong id="modalTotal">₹0</strong></p><form id="paymentForm"><label>Full name<input required type="text" placeholder="Your name"></label><label>Delivery address<input required type="text" placeholder="Flat, street, Bengaluru"></label><div class="payment-options"><span>Pay securely with</span><label class="pay-option"><input required name="payment" type="radio" value="upi" checked><b>UPI</b><small>GPay · PhonePe</small></label><label class="pay-option"><input name="payment" type="radio" value="card"><b>Card</b><small>Credit · Debit</small></label></div><button class="button button-dark" type="submit">Place my order <span>↗</span></button></form><p class="secure-note">⌁ Secure checkout · No payment is charged in this demo</p></div>
+  </div>
+  <div class="toast" id="toast">Added to your flower bag</div>
+  <script src="script.js"></script>
+</body>
+</html>
